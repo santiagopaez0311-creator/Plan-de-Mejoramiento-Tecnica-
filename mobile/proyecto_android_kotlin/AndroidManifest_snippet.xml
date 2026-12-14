@@ -1,0 +1,6 @@
+<!-- Agregar en app/src/main/AndroidManifest.xml -->
+<!-- 1. Antes de <application>: -->
+<uses-permission android:name="android.permission.INTERNET" />
+
+<!-- 2. Como atributo dentro de <application ... >: -->
+<!-- android:usesCleartextTraffic="true" -->
